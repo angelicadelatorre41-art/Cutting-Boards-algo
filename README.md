@@ -1,1 +1,1 @@
-# Cutting-Boards-algo
+# Cutting-Boards-algo Always cut along the edge with the largest remaining cost to minimize the total expense of cutting smaller pieces later. Keep track of how many segments each cut affects in the perpendicular direction (horizontalPieces and verticalPieces). Use modulo 10^9+7 to avoid integer overflow. This is a standard greedy approach for minimizing board cutting costs.
